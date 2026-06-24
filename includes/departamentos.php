@@ -1,0 +1,26 @@
+<?php
+// includes/departamentos.php
+$departamentos_lista = [
+    'ACABADO',
+    'ALMACEN',
+    'ASEGURAMIENTO DE CALIDAD F1',
+    'ASUNTOS GENERALES',
+    'COMPRAS',
+    'CONTABILIDAD',
+    'CONTROL DE PRODUCCION',
+    'EMBARQUES',
+    'FUNDICION 1',
+    'FUNDICION 2',
+    'INGENIERÍA DE MANTENIMIENTO',
+    'INGENIERÍA FUNDICIÓN',
+    'INGENIERÍA MAQUINADO',
+    'INSPECCIÓN FUNDICION',
+    'INSPECCIÓN MAQUINADO',
+    'INSPECCIÓN PRODUCCION',
+    'MAQUINADO F1',
+    'MAQUINADO F2',
+    'MOLDES',
+    'PRESIDENCIA',
+    'PRODUCCIÓN',
+    'SEGURIDAD',
+];
